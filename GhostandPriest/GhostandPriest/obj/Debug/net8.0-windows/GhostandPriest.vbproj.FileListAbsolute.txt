@@ -1,0 +1,16 @@
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\bin\Debug\net8.0-windows\GhostandPriest.exe
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\bin\Debug\net8.0-windows\GhostandPriest.deps.json
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\bin\Debug\net8.0-windows\GhostandPriest.runtimeconfig.json
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\bin\Debug\net8.0-windows\GhostandPriest.dll
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\bin\Debug\net8.0-windows\GhostandPriest.pdb
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.Form1.resources
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.vbproj.GenerateResource.cache
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.AssemblyInfoInputs.cache
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.AssemblyInfo.vb
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.vbproj.CoreCompileInputs.cache
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.dll
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\refint\GhostandPriest.dll
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.pdb
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\GhostandPriest.genruntimeconfig.cache
+C:\Users\Josh Cabunoc\source\repos\GhostandPriest\GhostandPriest\obj\Debug\net8.0-windows\ref\GhostandPriest.dll
